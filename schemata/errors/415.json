@@ -1,0 +1,29 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://veupathdb.github.io/docs-api-schema/schemata/errors/410.json",
+  "title": "Unsupported Media Type",
+  "description": "415 error response body.",
+  "type": "object",
+  "properties": {
+    "status": {
+      "type": "string",
+      "enum": [
+        "unsupported-content-type"
+      ]
+    },
+    "message": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "status",
+    "message"
+  ],
+  "additionalProperties": false,
+  "examples": [
+    {
+      "status": "unsupported-content-type",
+      "message": "JSON request bodies are not supported"
+    }
+  ]
+}

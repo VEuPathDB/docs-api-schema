@@ -107,6 +107,18 @@ types:
       status: gone
       message: The target resource or its dependencies no longer exists.
 
+  # 415
+  UnsupportedMediaType:
+    displayName: Unsupported Media Type
+    description: |
+      The server server refused to accept the request because the message
+      content type is not supported.
+    type: Error
+    discriminatorValue: unsupported-content-type
+    example:
+      status: unsupported-content-type
+      message: JSON request bodies are not supported.
+
   # 422
   UnprocessableEntityError:
     displayName: Unprocessable Entity
